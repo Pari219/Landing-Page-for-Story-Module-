@@ -4,13 +4,7 @@
 
 StoryForge is a front-end prototype that demonstrates how an AI platform could generate, manage, preview, and publish social media stories from a single dashboard. The project focuses on clean UI/UX, responsiveness, animations, accessibility, and interactive user experience.
 
----
 
-## 📸 Preview
-
-<img width="100%" src="https://via.placeholder.com/1200x650?text=StoryForge+Preview" alt="StoryForge Preview">
-
-> Replace this image with your own project screenshot.
 
 ---
 
