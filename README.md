@@ -149,13 +149,13 @@ StoryForge/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/storyforge.git
+git clone https://github.com/Pari219/Landing-Page-for-Story-Module.git
 ```
 
 ### Navigate to the project
 
 ```bash
-cd storyforge
+cd Landing-Page-for-Story-Module
 ```
 
 ### Open the project
